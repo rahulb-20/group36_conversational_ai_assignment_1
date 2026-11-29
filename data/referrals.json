@@ -1,0 +1,15 @@
+{
+  "_note": "Synthetic referral register. Codes, aliases and dates are invented; no real patient data.",
+  "referrals": [
+    {"code": "REF-2026-0001", "patient_alias": "Patient-001", "specialty": "cardiology", "issued": "2026-11-10", "expires": "2027-05-10", "status": "active", "priority": "routine"},
+    {"code": "REF-2026-0002", "patient_alias": "Patient-002", "specialty": "dermatology", "issued": "2026-11-12", "expires": "2027-05-12", "status": "active", "priority": "routine"},
+    {"code": "REF-2026-0003", "patient_alias": "Patient-003", "specialty": "orthopedics", "issued": "2026-11-15", "expires": "2027-05-15", "status": "active", "priority": "urgent"},
+    {"code": "REF-2026-0004", "patient_alias": "Patient-004", "specialty": "neurology", "issued": "2026-11-18", "expires": "2027-05-18", "status": "active", "priority": "routine"},
+    {"code": "REF-2026-0005", "patient_alias": "Patient-005", "specialty": "ent", "issued": "2026-11-20", "expires": "2027-05-20", "status": "active", "priority": "routine"},
+    {"code": "REF-2026-0006", "patient_alias": "Patient-006", "specialty": "ophthalmology", "issued": "2026-11-21", "expires": "2027-05-21", "status": "active", "priority": "routine"},
+    {"code": "REF-2026-0007", "patient_alias": "Patient-007", "specialty": "cardiology", "issued": "2026-01-05", "expires": "2026-07-05", "status": "active", "priority": "routine"},
+    {"code": "REF-2026-0008", "patient_alias": "Patient-008", "specialty": "dermatology", "issued": "2026-10-01", "expires": "2027-04-01", "status": "used", "priority": "routine"},
+    {"code": "REF-2026-0009", "patient_alias": "Patient-009", "specialty": "orthopedics", "issued": "2026-10-05", "expires": "2027-04-05", "status": "cancelled", "priority": "routine"},
+    {"code": "REF-2026-0010", "patient_alias": "Patient-010", "specialty": "cardiology", "issued": "2026-11-25", "expires": "2027-05-25", "status": "active", "priority": "routine"}
+  ]
+}

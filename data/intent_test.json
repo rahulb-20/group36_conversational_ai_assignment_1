@@ -1,0 +1,20 @@
+{
+  "_note": "Held-out test utterances. Written separately from the training set; never used for fitting.",
+  "items": [
+    ["hello there", "greet"], ["hiya", "greet"], ["good day", "greet"], ["hey assistant", "greet"],
+    ["I'd like to arrange a specialist appointment", "book"], ["could you book me in with a specialist", "book"], ["I got referred and need to schedule a visit", "book"], ["please make an appointment for me", "book"], ["need to book a consultation slot", "book"],
+    ["are there any more slots", "more_options"], ["these don't work, anything else", "more_options"], ["show different times", "more_options"], ["got other alternatives", "more_options"],
+    ["what do I need to bring along", "faq"], ["is there car parking", "faq"], ["when are you open", "faq"], ["how long does a referral stay valid", "faq"], ["what's the consultation fee", "faq"], ["is the building accessible by wheelchair", "faq"],
+    ["please cancel my booking", "cancel"], ["I need to cancel the appointment", "cancel"], ["cancel that appointment", "cancel"], ["I won't be able to come, cancel it", "cancel"],
+    ["can I reschedule my appointment", "reschedule"], ["I'd like to move my booking to another date", "reschedule"], ["shift my appointment please", "reschedule"], ["need to postpone the visit", "reschedule"],
+    ["show my booking details", "status"], ["what details have you collected", "status"], ["when is my appointment again", "status"], ["give me a summary", "status"],
+    ["let's start over", "restart"], ["reset and begin again", "restart"], ["start afresh", "restart"],
+    ["what can you help with", "help"], ["I'm not sure how this works", "help"], ["guide me please", "help"],
+    ["let me talk to a human", "handoff"], ["connect me with the front desk", "handoff"], ["I want a real agent", "handoff"],
+    ["thanks, bye", "goodbye"], ["that's all, thank you", "goodbye"], ["see you later", "goodbye"],
+    ["what tablet should I take for fever", "medical_advice"], ["is this rash dangerous", "medical_advice"], ["can you tell me what my scan means", "medical_advice"], ["should I worry about my knee pain", "medical_advice"],
+    ["what's the weather like", "out_of_scope"], ["tell me something funny", "out_of_scope"], ["book a train ticket to mumbai", "out_of_scope"], ["who is the president of the usa", "out_of_scope"], ["play a song", "out_of_scope"],
+    ["yes that's correct", "affirm"], ["yup", "affirm"], ["okay go ahead", "affirm"], ["sure, confirm", "affirm"],
+    ["no thank you", "deny"], ["nope, not right", "deny"], ["that's incorrect", "deny"]
+  ]
+}

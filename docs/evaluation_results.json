@@ -1,0 +1,214 @@
+{
+  "env": {
+    "python": "3.13.18",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39"
+  },
+  "intent": {
+    "train_examples": 219,
+    "classes": 15,
+    "cv_accuracy_mean": 0.5798097251585623,
+    "cv_accuracy_std": 0.04967500274994665,
+    "cv_macro_f1_mean": 0.5733564213564213,
+    "cv_macro_f1_std": 0.04902272985177198,
+    "heldout_n": 59,
+    "heldout_accuracy_model": 0.9491525423728814,
+    "heldout_macro_f1_model": 0.9446272246272247,
+    "heldout_accuracy_pipeline": 0.9661016949152542,
+    "heldout_macro_f1_pipeline": 0.9674843674843675,
+    "heldout_below_threshold": 3,
+    "train_seconds": 0.14000294099997745,
+    "per_class": {
+      "affirm": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "book": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 5.0
+      },
+      "cancel": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "deny": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "faq": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "goodbye": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "greet": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "handoff": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "help": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1-score": 0.8571428571428571,
+        "support": 3.0
+      },
+      "medical_advice": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 4.0
+      },
+      "more_options": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "out_of_scope": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 5.0
+      },
+      "reschedule": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "restart": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "status": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "accuracy": 0.9661016949152542,
+      "macro avg": {
+        "precision": 0.9722222222222222,
+        "recall": 0.9700000000000001,
+        "f1-score": 0.9674843674843675,
+        "support": 59.0
+      },
+      "weighted avg": {
+        "precision": 0.9731638418079097,
+        "recall": 0.9661016949152542,
+        "f1-score": 0.9659304913542202,
+        "support": 59.0
+      }
+    },
+    "errors": [
+      {
+        "text": "can you tell me what my scan means",
+        "gold": "medical_advice",
+        "pred": "help"
+      },
+      {
+        "text": "book a train ticket to mumbai",
+        "gold": "out_of_scope",
+        "pred": "book"
+      }
+    ]
+  },
+  "entities": {
+    "n": 20,
+    "exact_match": 1.0,
+    "slot_accuracy": 1.0,
+    "slots_scored": 33,
+    "errors": []
+  },
+  "faq": {
+    "n": 16,
+    "top1_accuracy": 1.0,
+    "errors": []
+  },
+  "dialogue": {
+    "scenarios": [
+      {
+        "id": "UC1",
+        "title": "Step-by-step booking (context carried across turns)",
+        "turns": 7,
+        "success": true
+      },
+      {
+        "id": "UC2",
+        "title": "One-shot request; assistant asks only for the missing date",
+        "turns": 4,
+        "success": true
+      },
+      {
+        "id": "UC3",
+        "title": "User correction after options were offered",
+        "turns": 6,
+        "success": true
+      },
+      {
+        "id": "UC4",
+        "title": "No slots for the request; alternatives offered and accepted",
+        "turns": 3,
+        "success": true
+      },
+      {
+        "id": "UC5",
+        "title": "Clinic question mid-flow, then reschedule and cancel",
+        "turns": 12,
+        "success": true
+      },
+      {
+        "id": "N1",
+        "title": "Negative: malformed, unknown and expired referral codes, then hand-off",
+        "turns": 3,
+        "success": true
+      },
+      {
+        "id": "N2",
+        "title": "Negative: invalid dates, out-of-scope, medical advice and nonsense input",
+        "turns": 9,
+        "success": true
+      },
+      {
+        "id": "N3",
+        "title": "Edge: referral covers a different specialty; unsupported specialty",
+        "turns": 4,
+        "success": true
+      }
+    ],
+    "task_success_rate": 1.0,
+    "mean_turns": 6,
+    "latency_ms": {
+      "n": 240,
+      "repeats": 5,
+      "mean": 2.1090843000012662,
+      "p50": 2.145033999994439,
+      "p95": 3.5282509999774447,
+      "max": 4.998615000005202
+    }
+  }
+}

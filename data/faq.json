@@ -1,0 +1,83 @@
+{
+  "_note": "Synthetic clinic policy guide used for retrieval. Each answer is cited by its id.",
+  "entries": [
+    {
+      "id": "FAQ-01",
+      "question": "What should I bring to my appointment?",
+      "keywords": "bring documents carry need items paperwork",
+      "answer": "Bring your referral letter, a photo ID, any previous test reports and your current medication list."
+    },
+    {
+      "id": "FAQ-02",
+      "question": "How early should I arrive?",
+      "keywords": "arrive early reach before time late check-in",
+      "answer": "Please arrive 15 minutes before your slot for check-in. If you are more than 10 minutes late the slot may be released."
+    },
+    {
+      "id": "FAQ-03",
+      "question": "How long is a referral valid?",
+      "keywords": "referral valid validity expire expiry how long months",
+      "answer": "A referral is valid for 6 months from its issue date and can be used for one first specialist appointment."
+    },
+    {
+      "id": "FAQ-04",
+      "question": "What if my referral has expired?",
+      "keywords": "expired referral renew new referral old",
+      "answer": "An expired referral cannot be used for booking. Ask your referring doctor to issue a new one."
+    },
+    {
+      "id": "FAQ-05",
+      "question": "How do I cancel or reschedule an appointment?",
+      "keywords": "cancel cancellation reschedule rescheduling change move policy notice fee",
+      "answer": "You can cancel or reschedule here free of charge up to 24 hours before the appointment. Just say 'cancel' or 'reschedule'."
+    },
+    {
+      "id": "FAQ-06",
+      "question": "Is parking available at the clinics?",
+      "keywords": "parking car park vehicle bike",
+      "answer": "All four locations have visitor parking. City Centre Hospital parking is paid; the other locations are free."
+    },
+    {
+      "id": "FAQ-07",
+      "question": "What are the clinic opening hours?",
+      "keywords": "opening hours timings open close working days sunday",
+      "answer": "Specialist clinics run Monday to Saturday between 09:00 and 18:00. All locations are closed on Sundays."
+    },
+    {
+      "id": "FAQ-08",
+      "question": "Can I book a same-day appointment?",
+      "keywords": "same day today urgent walk-in immediately",
+      "answer": "Same-day specialist appointments cannot be booked through this assistant. The earliest bookable slot is the next working day."
+    },
+    {
+      "id": "FAQ-09",
+      "question": "How much does a consultation cost?",
+      "keywords": "cost fee price charge payment insurance pay",
+      "answer": "A first specialist consultation costs a flat mock fee of 800 units, payable at the front desk. Insurance pre-approval is handled at check-in."
+    },
+    {
+      "id": "FAQ-10",
+      "question": "Do I need a referral to see a specialist?",
+      "keywords": "need referral without referral required mandatory",
+      "answer": "Yes. A valid referral code from a general practitioner is required for every first specialist appointment."
+    },
+    {
+      "id": "FAQ-11",
+      "question": "Can someone accompany me or is the clinic wheelchair accessible?",
+      "keywords": "wheelchair accessible accessibility companion attendant accompany",
+      "answer": "All locations are wheelchair accessible and one companion may accompany you into the consultation."
+    },
+    {
+      "id": "FAQ-12",
+      "question": "Which specialties and locations do you cover?",
+      "keywords": "which specialties locations departments available offer cover list",
+      "answer": "We cover Cardiology, Dermatology, Orthopedics, Neurology, ENT and Ophthalmology across Riverside, Hilltop, City Centre and Lakeview. Not every specialty runs at every location."
+    },
+    {
+      "id": "FAQ-13",
+      "question": "Where do I find my referral code, or what if I lost it?",
+      "keywords": "referral code find lost missing do not have letter where printed number forgot",
+      "answer": "The referral code is printed at the top of your referral letter and in the SMS from your referring doctor (format REF-YYYY-NNNN). If you have lost it, ask the referring doctor's office to resend it."
+    }
+  ]
+}

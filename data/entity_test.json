@@ -1,0 +1,25 @@
+{
+  "_note": "Labelled utterances for the entity extractor. 'today' is fixed at 2026-12-01 (a Tuesday) in the evaluation.",
+  "items": [
+    {"text": "my referral code is REF-2026-0001", "expect": {"referral_code": "REF-2026-0001"}},
+    {"text": "ref 2026 0003", "expect": {"referral_code": "REF-2026-0003"}},
+    {"text": "it's ref20260005", "expect": {"referral_code": "REF-2026-0005"}},
+    {"text": "I need a cardiologist at Riverside tomorrow", "expect": {"specialty": "cardiology", "location": "riverside", "date": "2026-12-02"}},
+    {"text": "skin doctor please", "expect": {"specialty": "dermatology"}},
+    {"text": "cardiolgy", "expect": {"specialty": "cardiology"}},
+    {"text": "orthopaedic at lake view on friday", "expect": {"specialty": "orthopedics", "location": "lakeview", "date": "2026-12-04"}},
+    {"text": "city center on 10 Dec in the morning", "expect": {"location": "city_centre", "date": "2026-12-10", "time_pref": "morning"}},
+    {"text": "2026-12-15 afternoon", "expect": {"date": "2026-12-15", "time_pref": "afternoon"}},
+    {"text": "actually make it Hilltop instead of Riverside", "expect": {"location": "hilltop"}},
+    {"text": "change from riverside to lakeview", "expect": {"location": "lakeview"}},
+    {"text": "not riverside, city centre", "expect": {"location": "city_centre"}},
+    {"text": "eye specialist, any location, earliest available", "expect": {"specialty": "ophthalmology", "location": "any", "date": "flexible"}},
+    {"text": "day after tomorrow", "expect": {"date": "2026-12-03"}},
+    {"text": "next monday at hiltop", "expect": {"location": "hilltop", "date": "2026-12-07"}},
+    {"text": "15/12/2026", "expect": {"date": "2026-12-15"}},
+    {"text": "Dec 9th", "expect": {"date": "2026-12-09"}},
+    {"text": "ENT with REF-2026-0005 at Hilltop", "expect": {"referral_code": "REF-2026-0005", "specialty": "ent", "location": "hilltop"}},
+    {"text": "neurologist downtown", "expect": {"specialty": "neurology", "location": "city_centre"}},
+    {"text": "in 3 days", "expect": {"date": "2026-12-04"}}
+  ]
+}

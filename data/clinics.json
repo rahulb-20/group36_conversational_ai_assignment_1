@@ -1,0 +1,269 @@
+{
+  "_note": "Synthetic data created for the assignment. No real clinics, doctors or patients.",
+  "specialties": {
+    "cardiology": {
+      "label": "Cardiology",
+      "synonyms": [
+        "cardiology",
+        "cardiologist",
+        "cardiac",
+        "heart specialist",
+        "heart doctor",
+        "heart"
+      ]
+    },
+    "dermatology": {
+      "label": "Dermatology",
+      "synonyms": [
+        "dermatology",
+        "dermatologist",
+        "skin specialist",
+        "skin doctor",
+        "skin"
+      ]
+    },
+    "orthopedics": {
+      "label": "Orthopedics",
+      "synonyms": [
+        "orthopedics",
+        "orthopaedics",
+        "orthopedic",
+        "orthopaedic",
+        "orthopedist",
+        "ortho",
+        "bone specialist",
+        "bone doctor",
+        "joint specialist"
+      ]
+    },
+    "neurology": {
+      "label": "Neurology",
+      "synonyms": [
+        "neurology",
+        "neurologist",
+        "neuro",
+        "nerve specialist",
+        "brain specialist"
+      ]
+    },
+    "ent": {
+      "label": "ENT",
+      "synonyms": [
+        "ent",
+        "ear nose throat",
+        "ear nose and throat",
+        "otolaryngology",
+        "ent specialist"
+      ]
+    },
+    "ophthalmology": {
+      "label": "Ophthalmology",
+      "synonyms": [
+        "ophthalmology",
+        "ophthalmologist",
+        "eye specialist",
+        "eye doctor",
+        "eye clinic",
+        "eye",
+        "eyes"
+      ]
+    }
+  },
+  "unsupported_specialties": [
+    "oncology",
+    "oncologist",
+    "psychiatry",
+    "psychiatrist",
+    "pediatrics",
+    "paediatrics",
+    "pediatrician",
+    "gynecology",
+    "gynaecology",
+    "gynecologist",
+    "urology",
+    "urologist",
+    "dentist",
+    "dental",
+    "nephrology",
+    "pulmonology",
+    "rheumatology"
+  ],
+  "locations": {
+    "riverside": {
+      "label": "Riverside Clinic",
+      "code": "RIV",
+      "address": "12 River Road (synthetic)",
+      "synonyms": [
+        "riverside clinic",
+        "riverside",
+        "river side"
+      ]
+    },
+    "hilltop": {
+      "label": "Hilltop Medical Centre",
+      "code": "HIL",
+      "address": "4 Summit Lane (synthetic)",
+      "synonyms": [
+        "hilltop medical centre",
+        "hilltop medical center",
+        "hilltop",
+        "hill top"
+      ]
+    },
+    "city_centre": {
+      "label": "City Centre Hospital",
+      "code": "CTY",
+      "address": "1 Central Square (synthetic)",
+      "synonyms": [
+        "city centre hospital",
+        "city center hospital",
+        "city centre",
+        "city center",
+        "downtown",
+        "central hospital"
+      ]
+    },
+    "lakeview": {
+      "label": "Lakeview Clinic",
+      "code": "LAK",
+      "address": "88 Lake Drive (synthetic)",
+      "synonyms": [
+        "lakeview clinic",
+        "lakeview",
+        "lake view"
+      ]
+    }
+  },
+  "schedules": [
+    {
+      "doctor": "Dr. A. Rao",
+      "specialty": "cardiology",
+      "location": "riverside",
+      "weekdays": [
+        0,
+        2,
+        4
+      ],
+      "start": "09:00",
+      "end": "13:00"
+    },
+    {
+      "doctor": "Dr. B. Menon",
+      "specialty": "cardiology",
+      "location": "city_centre",
+      "weekdays": [
+        1,
+        3,
+        5
+      ],
+      "start": "14:00",
+      "end": "18:00"
+    },
+    {
+      "doctor": "Dr. C. Shah",
+      "specialty": "dermatology",
+      "location": "hilltop",
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start": "10:00",
+      "end": "13:00"
+    },
+    {
+      "doctor": "Dr. D. Iyer",
+      "specialty": "dermatology",
+      "location": "city_centre",
+      "weekdays": [
+        2
+      ],
+      "start": "14:00",
+      "end": "17:00"
+    },
+    {
+      "doctor": "Dr. E. Khan",
+      "specialty": "orthopedics",
+      "location": "riverside",
+      "weekdays": [
+        1,
+        3
+      ],
+      "start": "09:00",
+      "end": "12:00"
+    },
+    {
+      "doctor": "Dr. F. Das",
+      "specialty": "orthopedics",
+      "location": "lakeview",
+      "weekdays": [
+        0,
+        2,
+        4
+      ],
+      "start": "15:00",
+      "end": "18:00"
+    },
+    {
+      "doctor": "Dr. G. Nair",
+      "specialty": "neurology",
+      "location": "city_centre",
+      "weekdays": [
+        0,
+        3
+      ],
+      "start": "09:00",
+      "end": "12:00"
+    },
+    {
+      "doctor": "Dr. H. Bose",
+      "specialty": "ent",
+      "location": "hilltop",
+      "weekdays": [
+        1,
+        4
+      ],
+      "start": "09:00",
+      "end": "12:00"
+    },
+    {
+      "doctor": "Dr. I. Paul",
+      "specialty": "ent",
+      "location": "lakeview",
+      "weekdays": [
+        3
+      ],
+      "start": "10:00",
+      "end": "13:00"
+    },
+    {
+      "doctor": "Dr. J. Sen",
+      "specialty": "ophthalmology",
+      "location": "lakeview",
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "start": "09:00",
+      "end": "12:00"
+    },
+    {
+      "doctor": "Dr. K. Roy",
+      "specialty": "ophthalmology",
+      "location": "riverside",
+      "weekdays": [
+        2
+      ],
+      "start": "14:00",
+      "end": "17:00"
+    }
+  ],
+  "slot_minutes": 30,
+  "occupancy_percent": 45
+}

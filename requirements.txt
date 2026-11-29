@@ -1,0 +1,8 @@
+# Core runtime + tests. CPU only, no model downloads.
+scikit-learn>=1.3
+numpy>=1.24
+rapidfuzz>=3.0
+fastapi>=0.110
+uvicorn>=0.27
+pytest>=7.4
+httpx>=0.26
