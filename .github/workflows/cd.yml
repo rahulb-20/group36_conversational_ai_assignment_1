@@ -41,7 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Build image
-        run: docker build --tag referral-assistant:ci .
+        run: docker build --label "org.opencontainers.image.source=https://github.com/${GITHUB_REPOSITORY}" --tag referral-assistant:ci .
       - name: Smoke test the running container
         run: |
           docker run --detach --name assistant --publish 8000:8000 referral-assistant:ci
